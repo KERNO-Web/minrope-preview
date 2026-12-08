@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#161a2e"/><stop offset="1" stop-color="#14151D"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#7190FF" stop-opacity="0.5"/><stop offset="1" stop-color="#7190FF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="pane" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7190FF" stop-opacity="0.34"/>
+    <stop offset="0.6" stop-color="#9961F4" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#9961F4" stop-opacity="0.04"/>
+  </linearGradient>
+  <linearGradient id="paneEdge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F1F1F5" stop-opacity="0.65"/>
+    <stop offset="0.5" stop-color="#7190FF" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#D06AF0" stop-opacity="0.2"/>
+  </linearGradient>
+  <filter id="g" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0.07"/></feComponentTransfer>
+  </filter></defs>
+
+<rect width="1600" height="1000" fill="url(#bg)"/>
+<ellipse cx="900" cy="480" rx="700" ry="460" fill="url(#glow)"/>
+<g transform="translate(1200 390) rotate(-10) skewX(-12)" opacity="0.4">
+  <rect x="-200" y="-124" width="400" height="248" rx="16" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-164" y="-88" width="136" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<g transform="translate(1093.3 418.3) rotate(-10.7) skewX(-13)" opacity="0.5">
+  <rect x="-230" y="-142.6" width="460" height="285.2" rx="18" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-194" y="-106.6" width="156.4" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<g transform="translate(986.7 446.7) rotate(-11.3) skewX(-14)" opacity="0.6">
+  <rect x="-260" y="-161.2" width="520" height="322.4" rx="20" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-224" y="-125.2" width="176.8" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<g transform="translate(880 475) rotate(-12) skewX(-15)" opacity="0.7">
+  <rect x="-290" y="-179.8" width="580" height="359.6" rx="22" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-254" y="-143.8" width="197.2" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<g transform="translate(773.3 503.3) rotate(-12.7) skewX(-16)" opacity="0.8">
+  <rect x="-320" y="-198.4" width="640" height="396.8" rx="24" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-284" y="-162.4" width="217.6" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<g transform="translate(666.7 531.7) rotate(-13.3) skewX(-17)" opacity="0.9">
+  <rect x="-350" y="-217" width="700" height="434" rx="26" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-314" y="-181" width="238" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<g transform="translate(560 560) rotate(-14) skewX(-18)" opacity="1">
+  <rect x="-380" y="-235.6" width="760" height="471.2" rx="28" fill="url(#pane)" stroke="url(#paneEdge)" stroke-width="2"/>
+  <rect x="-344" y="-199.6" width="258.4" height="6" rx="3" fill="#F1F1F5" opacity="0.28"/>
+</g>
+<rect width="1600" height="1000" filter="url(#g)"/>
+</svg>
